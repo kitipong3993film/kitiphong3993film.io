@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-image: url("images/2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container {
+    background-image: url("images/1.jpg");
+    padding: 80px 80px;
+    border-radius: 80px;
+    text-align: center;
+    box-shadow: 0 0px 200px rgb(255, 255, 255);
+    width: 500px;
+}
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 55px;
+    font-weight: 900;
+    color: #ff4d6d;
+    background: linear-gradient(to right,#000000,#ff000098,#ff0000, #ff859b,#ffdcdc);
+    background-clip: text;              /* สำคัญ */
+    -webkit-background-clip: text;      /* สำหรับ Chrome */
+    color: transparent;                 /* สำคัญมาก */
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#message {
+    font-size: 20px; /* ข้อความแจ้งเตือน */
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+img {
+    margin-bottom: 10px;
+    width: 200px;      /* กำหนดขนาด */
+    height: 200px;     /* ต้องเท่ากับ width */
+    border-radius: 50%;
+    object-fit: cover; /* ไม่ให้รูปยืด */
+    border: 2px solid #000000;
+    box-shadow: 0 0px 200px rgb(255, 53, 53);
+}
+
+input {
+    font-family: 'Itim', cursive;
+    font-size: 20px;   /* ขนาดตัวหนังสือบนปุ่ม */
+    padding: 10px;
+    width: 80%;
+    border-radius: 10px;
+    border: 1px solid #000000;
+    margin-bottom: 1px;
+}
+
+button {
+    font-family: 'Itim', cursive;
+    font-size: 30px;   /* ขนาดตัวหนังสือบนปุ่ม */
+    padding: 20px 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ec1191;
+    box-shadow: 0 0px 200px rgb(255, 53, 53);
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* เอฟเฟกต์ตอนเอาเมาส์ไปชี้ */
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+button:hover {
+    background-color: #ff80f4;
+}
